@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compatibility list | Recomp360</title>
+<meta name="description" content="Every game on the Recomp Marketplace: title ID, game folder type, and the title update needed to play online over Recomp Live.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .page-hero { padding: 80px 0 40px; text-align: center; position: relative; overflow: hidden; }
+  .page-hero::before { content: ""; position: absolute; inset: -40% -10% auto; height: 140%; background: radial-gradient(ellipse at 50% 0%, rgba(93,194,30,.22), transparent 60%); pointer-events: none; }
+  .page-hero .wrap { position: relative; }
+  .page-hero h1 { font-size: clamp(36px, 5.4vw, 58px); margin: 18px 0 12px; }
+  .compat { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; font-size: 15px; }
+  .compat th, .compat td { text-align: left; padding: 16px 18px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  .compat th { color: var(--muted); font-weight: 600; font-size: 12.5px; text-transform: uppercase; letter-spacing: .6px; background: var(--panel-2); white-space: nowrap; }
+  .compat tr:last-child td { border-bottom: 0; }
+  .compat tbody tr:hover td { background: rgba(255,255,255,.02); }
+  .compat code { font-family: "Cascadia Mono", Consolas, monospace; color: #a6ec7a; font-size: 14px; }
+  .gm { display: flex; align-items: center; gap: 14px; min-width: 240px; }
+  .gm img { width: 46px; height: 62px; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 14px rgba(0,0,0,.45); flex-shrink: 0; }
+  .gm b { display: block; font-size: 15.5px; }
+  .gm span { color: var(--muted); font-size: 13px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px; font-size: 13px; font-weight: 600; white-space: nowrap; }
+  .pill.yes { background: rgba(93,194,30,.14); color: #a6ec7a; border: 1px solid rgba(93,194,30,.35); }
+  .pill.no { background: rgba(255,255,255,.06); color: #c3cdc6; border: 1px solid rgba(255,255,255,.12); }
+  .pill.live { background: rgba(80,160,255,.12); color: #9ccaff; border: 1px solid rgba(80,160,255,.32); }
+  .tu-detail { display: block; color: var(--muted); font-size: 13px; margin-top: 5px; }
+  .legend { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+  .legend .type { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .live-box { margin-top: 40px; display: grid; grid-template-columns: auto 1fr; gap: 22px; padding: 28px 30px; border-radius: 18px; background: radial-gradient(ellipse at 0% 0%, rgba(80,160,255,.14), transparent 60%), var(--panel); border: 1px solid rgba(80,160,255,.3); }
+  .live-box .icon { background: rgba(80,160,255,.14); color: #9ccaff; margin: 0; }
+  .live-box h3 { margin: 0 0 8px; font-size: 20px; }
+  .live-box p { margin: 0 0 10px; color: var(--muted); }
+  .live-box p:last-child { margin-bottom: 0; }
+  .live-box b { color: var(--text); }
+  @media (max-width: 900px) { .legend { grid-template-columns: 1fr 1fr; } .compat .hide-sm { display: none; } }
+  @media (max-width: 600px) { .legend { grid-template-columns: 1fr; } .live-box { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="orb"></span>Recomp360</a>
+    <nav class="links">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#add-games">Adding games</a>
+      <a href="compatibility.html" style="color:var(--text)">Compatibility</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm dl-link" href="https://github.com/CBJaxxx/Recomp360/releases/download/windows-installer/Recomp360-Setup.exe">Download</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">RECOMP MARKETPLACE</span>
+      <h1>Compatibility list</h1>
+      <p class="lead" style="margin-bottom:0">Every game on the Recomp Marketplace, the folder it goes in, and the title update it was recompiled with.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div style="overflow-x:auto">
+        <table class="compat">
+          <thead>
+            <tr><th>Game</th><th>Title ID</th><th>Game folder</th><th>Title update</th><th class="hide-sm">Recomp Live</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><div class="gm"><img src="assets/covers/41560817.jpg" alt=""><div><b>Call of Duty: Modern Warfare 2</b><span>Disc game · 2009</span></div></div></td>
+              <td><code>41560817</code></td>
+              <td><code>00007000</code><span class="tu-detail">Games on Demand</span></td>
+              <td><span class="pill yes">Required</span><span class="tu-detail">Title Update 8 (<code>000B0000</code>)</span></td>
+              <td class="hide-sm"><span class="pill live">Online · Co-op</span><span class="tu-detail">Needs Title Update 8</span></td>
+            </tr>
+            <tr>
+              <td><div class="gm"><img src="assets/covers/415608C5.jpg" alt=""><div><b>Family Guy: Back to the Multiverse</b><span>Disc game · 2012</span></div></div></td>
+              <td><code>415608C5</code></td>
+              <td><code>00007000</code><span class="tu-detail">Games on Demand</span></td>
+              <td><span class="pill yes">Required</span><span class="tu-detail">The game's title update, version 0.0.1.2 (<code>000B0000</code>)</span></td>
+              <td class="hide-sm"><span class="pill live">Online · Split-screen</span><span class="tu-detail">Needs the title update</span></td>
+            </tr>
+            <tr>
+              <td><div class="gm"><img src="assets/covers/584109DB.jpg" alt=""><div><b>A World of Keflings</b><span>Xbox Live Arcade · 2010</span></div></div></td>
+              <td><code>584109DB</code></td>
+              <td><code>000D0000</code><span class="tu-detail">Xbox Live Arcade</span></td>
+              <td><span class="pill yes">Required</span><span class="tu-detail">Title Update 2, version 0.0.3.2 (<code>000B0000</code>)</span></td>
+              <td class="hide-sm"><span class="pill live">Online · Split-screen</span><span class="tu-detail">Needs Title Update 2</span></td>
+            </tr>
+            <tr>
+              <td><div class="gm"><img src="assets/covers/58411256.jpg" alt=""><div><b>Spartacus Legends</b><span>Xbox Live Arcade · 2013</span></div></div></td>
+              <td><code>58411256</code></td>
+              <td><code>000D0000</code><span class="tu-detail">Xbox Live Arcade</span></td>
+              <td><span class="pill no">None</span><span class="tu-detail">Recompiled without a title update</span></td>
+              <td class="hide-sm"><span class="pill live">Online</span><span class="tu-detail">No title update needed</span></td>
+            </tr>
+            <tr>
+              <td><div class="gm"><img src="assets/covers/58410B0F.jpg" alt=""><div><b>Motocross Madness</b><span>Xbox Live Arcade · 2013</span></div></div></td>
+              <td><code>58410B0F</code></td>
+              <td><code>000D0000</code><span class="tu-detail">Xbox Live Arcade</span></td>
+              <td><span class="pill no">None</span><span class="tu-detail">Recompiled without a title update</span></td>
+              <td class="hide-sm"><span class="pill live">Online · Split-screen</span><span class="tu-detail">No title update needed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="live-box">
+        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
+        <div>
+          <h3>Playing online needs the same title update</h3>
+          <p>Each game was recompiled with the title update listed above, or with none. To play a game online over <b>Recomp Live</b>, your copy must have <b>exactly that title update</b>, so your game version matches everyone else's.</p>
+          <p>Without it your game version won't match the other players', and you can't join them online. The game may still start, but online play over Recomp Live won't work.</p>
+          <p>Games marked <b>None</b> were recompiled without a title update, so the game alone is enough to play online.</p>
+        </div>
+      </div>
+
+      <h3 class="sub">Game folder types</h3>
+      <p class="subp">Where each part goes inside <code style="color:#a6ec7a">Xbox360\Content\0000000000000000\&lt;Title ID&gt;\</code>. See <a href="index.html#add-games" style="color:#a6ec7a">Adding your games</a> for the full layout.</p>
+      <div class="legend">
+        <div class="type"><code>00007000</code><span><b>Disc game</b>, installed as Games on Demand</span></div>
+        <div class="type"><code>000D0000</code><span><b>Xbox Live Arcade game</b></span></div>
+        <div class="type"><code>000B0000</code><span><b>Title update</b> (the game's patch)</span></div>
+        <div class="type"><code>00000002</code><span><b>Downloadable content</b> (DLC)</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><div class="brand" style="font-size:16px;margin-bottom:8px"><span class="orb" style="width:20px;height:20px"></span>Recomp360</div>© <span id="year">2026</span> Recomp360</div>
+    <div class="legal">Recomp360 is a fan project and is not affiliated with, endorsed by, or sponsored by Microsoft or any game publisher. Xbox, Xbox 360 and Xbox LIVE are trademarks of Microsoft. All game titles belong to their respective owners. No games are distributed.</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
