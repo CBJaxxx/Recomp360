@@ -114,6 +114,32 @@
   .js .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
   .js .reveal.in { opacity: 1; transform: none; }
 
+  /* adding games */
+  .tree { background: #0a0c0b; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace; font-size: 14.5px; line-height: 1.75; white-space: pre; overflow-x: auto; color: #cfd9d1; }
+  .tree .d { color: #a6ec7a; font-weight: 600; }
+  .tree .c { color: #6f7d74; }
+  .tree .f { color: #e9efe9; }
+  .split { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: start; }
+  .types { display: grid; gap: 10px; }
+  .type { display: flex; gap: 14px; align-items: center; padding: 12px 16px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); }
+  .type code { font-family: "Cascadia Mono", Consolas, monospace; color: #a6ec7a; font-size: 14px; background: rgba(93,194,30,.1); padding: 3px 8px; border-radius: 6px; flex-shrink: 0; }
+  .type span { color: var(--muted); font-size: 14.5px; }
+  .type b { color: var(--text); font-weight: 600; }
+  table.ids { width: 100%; border-collapse: collapse; margin-top: 22px; font-size: 14.5px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  table.ids th, table.ids td { text-align: left; padding: 13px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  table.ids th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .5px; background: var(--panel-2); }
+  table.ids tr:last-child td { border-bottom: 0; }
+  table.ids code { font-family: "Cascadia Mono", Consolas, monospace; color: #a6ec7a; }
+  table.ids td.need { color: var(--muted); }
+  .g2 { grid-template-columns: 1fr 1fr; }
+  .path { display: block; margin: 12px 0; padding: 10px 14px; border-radius: 10px; background: #0a0c0b; border: 1px solid var(--line); font-family: "Cascadia Mono", Consolas, monospace; font-size: 13.5px; color: #a6ec7a; word-break: break-all; }
+  .card ol { margin: 10px 0 0; padding-left: 20px; color: var(--muted); font-size: 15px; }
+  .card ol li { margin-bottom: 6px; }
+  .note { margin-top: 22px; display: flex; gap: 14px; padding: 18px 20px; border-radius: var(--radius); background: rgba(232,170,40,.08); border: 1px solid rgba(232,170,40,.3); color: #e9dfc8; font-size: 15px; }
+  .note b { color: #f3c55a; }
+  .sub { font-size: 20px; margin: 56px 0 6px; }
+  .subp { color: var(--muted); margin: 0 0 18px; }
+  @media (max-width: 900px) { .split, .g2 { grid-template-columns: 1fr; } table.ids .hide-sm { display: none; } }
   @media (max-width: 900px) {
     .g3, .steps { grid-template-columns: 1fr 1fr; }
     nav.links { display: none; }
@@ -134,6 +160,7 @@
       <a href="#features">Features</a>
       <a href="#games">Games</a>
       <a href="#how">How it works</a>
+      <a href="#add-games">Adding games</a>
       <a href="#faq">FAQ</a>
     </nav>
     <a class="btn btn-primary btn-sm dl-link" href="https://github.com/CBJaxxx/Recomp360/releases/download/windows-installer/Recomp360-Setup.exe">Download</a>
@@ -200,12 +227,78 @@
       <div class="grid steps">
         <div class="card step reveal"><h3>Download &amp; install</h3><p>Get the Windows installer below and run it. Everything the console needs comes with it.</p></div>
         <div class="card step reveal"><h3>Create your profile</h3><p>Make a profile, create your avatar, and connect to Recomp Live to play with friends.</p></div>
-        <div class="card step reveal"><h3>Install games</h3><p>Pick a game from the Recomp Marketplace and add your own game files. Then play.</p></div>
+        <div class="card step reveal"><h3>Install games</h3><p>Pick a game from the Recomp Marketplace and <a href="#add-games" style="color:#a6ec7a">add your own game files</a>. Then play.</p></div>
       </div>
     </div>
   </section>
 
-  <section id="download" class="download alt">
+  <section id="add-games" class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>Adding your games</h2>
+        <p>Recomp360 reads your games in the same folder layout the Xbox 360 uses. Copy them from your console as they are, then put them on a USB drive or straight on the Recomp360 hard drive.</p>
+      </div>
+
+      <div class="split">
+        <div class="tree reveal"><span class="c">USB drive (or the Recomp360 hard drive)</span>
+└─ <span class="d">Xbox360</span>
+   └─ <span class="d">Content</span>
+      └─ <span class="d">0000000000000000</span>          <span class="c">16 zeros: for every profile</span>
+         └─ <span class="d">58410B0F</span>                  <span class="c">the game's title ID</span>
+            ├─ <span class="d">000D0000</span>               <span class="c">the game (Arcade)</span>
+            │  └─ <span class="f">7E38A2BCC89C941C7C…</span>  <span class="c">1.6 GB</span>
+            └─ <span class="d">00000002</span>               <span class="c">downloadable content</span>
+               └─ <span class="f">9E4C2D59CEC81BAA99…</span>  <span class="c">160 MB</span></div>
+        <div class="types reveal">
+          <div class="type"><code>000D0000</code><span><b>Xbox Live Arcade game</b></span></div>
+          <div class="type"><code>00007000</code><span><b>Disc game</b>, installed as Games on Demand</span></div>
+          <div class="type"><code>000B0000</code><span><b>Title update</b> (the game's patch)</span></div>
+          <div class="type"><code>00000002</code><span><b>Downloadable content</b> (DLC)</span></div>
+          <p class="subp" style="margin:8px 4px 0;font-size:14.5px">The example is Motocross Madness. Every game uses the same layout with its own title ID folder. Keep the file names exactly as the console made them: long letters and numbers, no extension.</p>
+        </div>
+      </div>
+
+      <h3 class="sub reveal">Title IDs for the Marketplace games</h3>
+      <p class="subp reveal">Each game's folder name, and what it needs from your console.</p>
+      <div class="reveal" style="overflow-x:auto">
+        <table class="ids">
+          <tr><th>Game</th><th>Title ID</th><th>Game folder</th><th class="hide-sm">You need</th></tr>
+          <tr><td>Call of Duty: Modern Warfare 2</td><td><code>41560817</code></td><td><code>00007000</code></td><td class="need hide-sm">The game, title update 8 (<code>000B0000</code>), and optionally the Stimulus Package (<code>00000002</code>)</td></tr>
+          <tr><td>Family Guy: Back to the Multiverse</td><td><code>415608C5</code></td><td><code>00007000</code></td><td class="need hide-sm">The game and its title update (<code>000B0000</code>)</td></tr>
+          <tr><td>Spartacus Legends</td><td><code>58411256</code></td><td><code>000D0000</code></td><td class="need hide-sm">The game</td></tr>
+          <tr><td>Motocross Madness</td><td><code>58410B0F</code></td><td><code>000D0000</code></td><td class="need hide-sm">The game, and optionally its DLC (<code>00000002</code>)</td></tr>
+          <tr><td>A World of Keflings</td><td><code>584109DB</code></td><td><code>000D0000</code></td><td class="need hide-sm">The game and its title update (<code>000B0000</code>)</td></tr>
+        </table>
+      </div>
+
+      <h3 class="sub reveal">Two ways to add them</h3>
+      <p class="subp reveal">Install the game's recomp from the Recomp Marketplace first. Then:</p>
+      <div class="grid g2">
+        <div class="card reveal">
+          <h3>From a USB drive</h3>
+          <ol>
+            <li>Copy the whole <b>Xbox360</b> folder to the top of the USB drive.</li>
+            <li>Plug the drive in while Recomp360 is running.</li>
+            <li>The game appears in <b>My Games</b>, straight from the USB drive.</li>
+            <li>To keep it on the console, copy it to the Hard Drive in <b>Settings › System › Storage</b>, just like on the Xbox 360.</li>
+          </ol>
+        </div>
+        <div class="card reveal">
+          <h3>Straight to the hard drive</h3>
+          <ol>
+            <li>Close Recomp360.</li>
+            <li>Paste this into File Explorer's address bar:<span class="path">%LOCALAPPDATA%\Recomp360\Console</span></li>
+            <li>Copy the <b>0000000000000000</b> folder from <b>Xbox360\Content</b> into it.</li>
+            <li>Start Recomp360. It finds the game when it starts.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="note reveal"><span>⚠</span><div><b>Downloadable content (00000002) must be copied with Settings › System › Storage.</b> The copy also unpacks it for the game. DLC copied with File Explorer won't work, and DLC only works from the Hard Drive, even when you play the game from a USB drive. Games and title updates work either way.</div></div>
+    </div>
+  </section>
+
+  <section id="download" class="download">
     <div class="wrap">
       <div class="dl-box reveal">
         <h2>Get Recomp360</h2>
