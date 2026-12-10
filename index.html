@@ -16,7 +16,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="30" height="30" style="display:block;width:30px;height:30px">Recomp360</a>
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="60" height="60" style="display:block;width:60px;height:60px;margin:-12px 0">Recomp360</a>
     <nav class="links">
       <a href="#features">Features</a>
       <a href="games.html">Games</a>
@@ -231,6 +231,6 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll('.reveal').forEach(e => io.observe(e));
 </script>
-<script src="assets/rain.js?v=3"></script>
+<script src="assets/rain.js?v=4"></script>
 </body>
 </html>

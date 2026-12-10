@@ -1,4 +1,4 @@
-// Tiny dark Recomp360 logos (assets/logo-rain.png, the favicon logo pre-darkened) raining behind
+// Tiny dark Recomp360 logos (assets/logo-rain-dark.png, the favicon logo pre-darkened) raining behind
 // the page in three depth layers: far ones are smaller, dimmer and slower and move less when the
 // page scrolls (parallax). Every style is set here so a cached site.css can't break the effect.
 //
@@ -11,9 +11,9 @@
 
   var LAYERS = [
     // per 1000px of width: count; size range px; fall time range s; opacity range; scroll factor
-    { count: 60, size: [4, 7], dur: [45, 70], op: [0.35, 0.55], k: 0.12 },
-    { count: 34, size: [7, 11], dur: [28, 42], op: [0.5, 0.7], k: 0.3 },
-    { count: 16, size: [11, 16], dur: [16, 26], op: [0.65, 0.85], k: 0.55 }
+    { count: 60, size: [4, 7], dur: [65, 100], op: [0.3, 0.5], k: 0.25 },
+    { count: 34, size: [7, 11], dur: [40, 60], op: [0.45, 0.65], k: 0.55 },
+    { count: 16, size: [11, 16], dur: [24, 36], op: [0.6, 0.8], k: 0.9 }
   ];
 
   var root = document.createElement('div');
@@ -46,7 +46,7 @@
         var left = Math.random() * 100, op = rand(spec.op).toFixed(2), delay = -Math.random() * dur;
         for (var copy = 0; copy < 2; copy++) {
           var img = document.createElement('img');
-          img.src = 'assets/logo-rain.png';
+          img.src = 'assets/logo-rain-dark.png';
           img.alt = '';
           img.style.cssText = 'left:' + left + '%;top:' + (copy * height - size) + 'px;width:' + size + 'px;height:' +
             size + 'px;opacity:' + op + ';animation-duration:' + dur + 's;animation-delay:' + delay + 's';
