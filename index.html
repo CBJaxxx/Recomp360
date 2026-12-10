@@ -10,7 +10,7 @@
 <meta property="og:description" content="The Xbox 360 dashboard experience, natively on your PC.">
 <meta property="og:image" content="assets/dashboard.jpg">
 <link rel="icon" href="assets/favicon.ico">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2">
 </head>
 <body>
 
@@ -231,6 +231,6 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll('.reveal').forEach(e => io.observe(e));
 </script>
-<script src="assets/rain.js"></script>
+<script src="assets/rain.js?v=2"></script>
 </body>
 </html>

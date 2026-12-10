@@ -143,9 +143,3 @@
 .stage.alpha { background: #d9472b; }
 .stage.beta { background: #e09a17; color: #1a1205; }
 .stage.release { background: #3fa316; }
-
-/* Dark Recomp360 logos raining behind the page (assets/rain.js). */
-.logo-rain { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
-.logo-rain .drop { position: absolute; top: -60px; animation: logo-fall linear infinite; will-change: transform; }
-.logo-rain .drop svg { width: 100%; height: 100%; display: block; }
-@keyframes logo-fall { from { transform: translateY(-60px) rotate(0deg); } to { transform: translateY(calc(100vh + 120px)) rotate(200deg); } }

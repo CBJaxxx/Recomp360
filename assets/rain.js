@@ -1,29 +1,31 @@
-// Dark Recomp360 logos (the orb) falling slowly behind the page.
+// Small dark Recomp360 logos (assets/logo-rain.png, from the favicon) raining behind the page.
+// Every style is set here so the effect never depends on a cached site.css.
 (function () {
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var logo = '<svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
-    '<defs><radialGradient id="o" cx="35%" cy="30%" r="75%">' +
-    '<stop offset="0" stop-color="#3d6b2a"/><stop offset=".35" stop-color="#1f4a12"/>' +
-    '<stop offset="1" stop-color="#0a1f08"/></radialGradient></defs>' +
-    '<circle cx="20" cy="20" r="17" fill="url(#o)"/>' +
-    '<circle cx="20" cy="20" r="17" fill="none" stroke="#2d5a1c" stroke-width="1.5"/>' +
-    '<path d="M11 21a9 9 0 0 1 18 0" fill="none" stroke="#4f8a35" stroke-width="2.2" stroke-linecap="round" opacity=".7"/>' +
-    '</svg>';
+  if (document.getElementById('logo-rain')) return;
+  var style = document.createElement('style');
+  style.textContent =
+    '#logo-rain{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;overflow:hidden;pointer-events:none}' +
+    '#logo-rain img{position:absolute;top:-80px;display:block;filter:brightness(.35) saturate(.8);' +
+    'animation-name:logo-rain-fall;animation-timing-function:linear;animation-iteration-count:infinite;will-change:transform}' +
+    '@keyframes logo-rain-fall{from{transform:translateY(-80px) rotate(0deg)}to{transform:translateY(calc(100vh + 160px)) rotate(240deg)}}';
+  document.head.appendChild(style);
   var layer = document.createElement('div');
-  layer.className = 'logo-rain';
-  var count = Math.round(Math.min(36, Math.max(14, window.innerWidth / 50)));
+  layer.id = 'logo-rain';
+  layer.setAttribute('aria-hidden', 'true');
+  var count = Math.round(Math.min(34, Math.max(12, window.innerWidth / 55)));
   for (var i = 0; i < count; i++) {
-    var d = document.createElement('div');
-    var size = 16 + Math.random() * 26;
+    var img = document.createElement('img');
+    var size = 18 + Math.random() * 26;
     var dur = 14 + Math.random() * 22;
-    d.className = 'drop';
-    d.innerHTML = logo;
-    d.style.left = (Math.random() * 100) + 'vw';
-    d.style.width = d.style.height = size + 'px';
-    d.style.opacity = (0.25 + Math.random() * 0.35).toFixed(2);
-    d.style.animationDuration = dur + 's';
-    d.style.animationDelay = (-Math.random() * dur) + 's';
-    layer.appendChild(d);
+    img.src = 'assets/logo-rain.png';
+    img.alt = '';
+    img.style.left = (Math.random() * 100) + '%';
+    img.style.width = img.style.height = size + 'px';
+    img.style.opacity = (0.35 + Math.random() * 0.35).toFixed(2);
+    img.style.animationDuration = dur + 's';
+    img.style.animationDelay = (-Math.random() * dur) + 's';
+    layer.appendChild(img);
   }
   document.body.insertBefore(layer, document.body.firstChild);
 })();
