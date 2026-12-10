@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games | Recomp360</title>
+<meta name="description" content="Every natively recompiled Xbox 360 game on the Recomp Marketplace.">
+<link rel="icon" href="assets/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<style>
+  .page-hero { padding: 80px 0 40px; text-align: center; position: relative; overflow: hidden; }
+  .page-hero::before { content: ""; position: absolute; inset: -40% -10% auto; height: 140%; background: radial-gradient(ellipse at 50% 0%, rgba(93,194,30,.22), transparent 60%); pointer-events: none; }
+  .page-hero .wrap { position: relative; }
+  .page-hero h1 { font-size: clamp(36px, 5.4vw, 58px); margin: 18px 0 12px; }
+  .stage-key { display: flex; justify-content: center; flex-wrap: wrap; gap: 18px; margin-top: 22px; color: var(--muted); font-size: 14px; }
+  .stage-key span.stage { position: static; margin-right: 6px; }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><span class="orb"></span>Recomp360</a>
+    <nav class="links">
+      <a href="index.html#features">Features</a>
+      <a href="games.html" style="color:var(--text)">Games</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#add-games">Adding games</a>
+      <a href="compatibility.html">Compatibility</a>
+      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#support">Support</a>
+      <a href="https://discord.gg/Q8UZeHTZHM" target="_blank" rel="noopener">Discord</a>
+    </nav>
+    <a class="btn btn-primary btn-sm dl-link" href="https://github.com/CBJaxxx/Recomp360/releases/download/windows-installer/Recomp360-Setup.exe">Download</a>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow">RECOMP MARKETPLACE</span>
+      <h1>Games</h1>
+      <p class="lead" style="margin-bottom:0">Each game is a native PC recompilation. You bring your own copy of the game; Recomp360 does the rest.</p>
+      <div class="stage-key">
+        <div><span class="stage alpha">Alpha</span>Early: playable, with known problems</div>
+        <div><span class="stage beta">Beta</span>Complete, still being polished</div>
+        <div><span class="stage release">Release</span>Finished and stable</div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:20px">
+    <div class="wrap">
+      <div class="grid games">
+        <div class="card game"><div class="cover"><span class="stage alpha">Alpha</span><img src="assets/covers/45410950.jpg" alt="Battlefield 3 cover"></div><div class="body"><h3>Battlefield 3</h3><p>The campaign at a native 60 frames per second, with EA Online sign-in over Recomp Live.</p><span class="tag">60 fps</span><span class="tag">DLC</span><span class="tag">New</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/584111E0.jpg" alt="Real Steel cover"></div><div class="body"><h3>Real Steel</h3><p>Build your robot and fight Player and Ranked matches online, with leaderboards.</p><span class="tag">Online</span><span class="tag">Leaderboards</span><span class="tag">DLC</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/454108E6.jpg" alt="Skate 3 cover"></div><div class="body"><h3>Skate 3</h3><p>Skate Port Carverton, sign in to EA Nation and freeskate online with other players.</p><span class="tag">Online</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/415608CB.jpg" alt="Call of Duty: Modern Warfare 3 cover"></div><div class="body"><h3>Call of Duty: Modern Warfare 3</h3><p>The campaign, Special Ops co-op and online multiplayer, running natively.</p><span class="tag">Online</span><span class="tag">Co-op</span><span class="tag">Split-screen</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/41560817.jpg" alt="Call of Duty: Modern Warfare 2 cover"></div><div class="body"><h3>Call of Duty: Modern Warfare 2</h3><p>The campaign, Spec Ops co-op and online multiplayer, running natively.</p><span class="tag">Online</span><span class="tag">Co-op</span><span class="tag">Split-screen</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage release">Release</span><img src="assets/covers/58411256.jpg" alt="Spartacus Legends cover"></div><div class="body"><h3>Spartacus Legends</h3><p>Fight your way from slave to legend in the arena, and take on others online.</p><span class="tag">Online</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage release">Release</span><img src="assets/covers/415608C5.jpg" alt="Family Guy: Back to the Multiverse cover"></div><div class="body"><h3>Family Guy: Back to the Multiverse</h3><p>Jump between parallel universes with the gang, solo or in split-screen.</p><span class="tag">Split-screen</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage release">Release</span><img src="assets/covers/58410B0F.jpg" alt="Motocross Madness cover"></div><div class="body"><h3>Motocross Madness</h3><p>Race your avatar through huge open tracks and pull off big tricks.</p><span class="tag">Online</span><span class="tag">Split-screen</span><span class="tag">Avatars</span></div></div>
+        <div class="card game"><div class="cover"><span class="stage release">Release</span><img src="assets/covers/584109DB.jpg" alt="A World of Keflings cover"></div><div class="body"><h3>A World of Keflings</h3><p>Build a kingdom with the tiny Keflings, together with friends.</p><span class="tag">Online</span><span class="tag">Split-screen</span><span class="tag">Avatars</span></div></div>
+      </div>
+      <p class="subp" style="margin-top:28px;text-align:center">Each game's title ID, folder type and title update are on the <a href="compatibility.html" style="color:#a6ec7a">compatibility list</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><div class="brand" style="font-size:16px;margin-bottom:8px"><span class="orb" style="width:20px;height:20px"></span>Recomp360</div>© <span id="year">2026</span> Recomp360 · <a href="https://ko-fi.com/recomp360" target="_blank" rel="noopener" style="color:#a6ec7a">Support Recomp Live on Ko-fi</a> · <a href="https://discord.gg/Q8UZeHTZHM" target="_blank" rel="noopener" style="color:#a6ec7a">Join our Discord</a></div>
+    <div class="legal">Recomp360 is a fan project and is not affiliated with, endorsed by, or sponsored by Microsoft or any game publisher. Xbox, Xbox 360 and Xbox LIVE are trademarks of Microsoft. All game titles belong to their respective owners. No games are distributed.</div>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
