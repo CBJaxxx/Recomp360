@@ -139,7 +139,7 @@
 
 /* Release stage badge on game covers. */
 .game .cover { position: relative; }
-.stage { position: absolute; top: 10px; left: 10px; z-index: 1; display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; color: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.5); }
+.stage { position: absolute; top: 10px; right: 10px; z-index: 1; display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; color: #fff; box-shadow: 0 3px 10px rgba(0,0,0,.5); }
 .stage.alpha { background: #d9472b; }
 .stage.beta { background: #e09a17; color: #1a1205; }
 .stage.release { background: #3fa316; }
