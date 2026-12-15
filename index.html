@@ -73,7 +73,7 @@
         <p>Each game is a native PC recompilation. You bring your own copy of the game; Recomp360 does the rest.</p>
       </div>
       <div class="grid games">
-        <div class="card game reveal"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/534507EF.jpg" alt="Condemned 2: Bloodshot cover"></div><div class="body"><h3>Condemned 2: Bloodshot</h3><p>First-person horror brawling at 60 frames per second, with online multiplayer back over Recomp Live.</p><span class="tag">60 fps</span><span class="tag">Online</span><span class="tag">New</span></div></div>
+        <div class="card game reveal"><div class="cover"><span class="stage release">Release</span><img src="assets/covers/534507EF.jpg" alt="Condemned 2: Bloodshot cover"></div><div class="body"><h3>Condemned 2: Bloodshot</h3><p>First-person horror brawling at 60 frames per second, with online multiplayer back over Recomp Live.</p><span class="tag">60 fps</span><span class="tag">Online</span><span class="tag">New</span></div></div>
         <div class="card game reveal"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/425307E6.jpg" alt="The Elder Scrolls V: Skyrim cover"></div><div class="body"><h3>The Elder Scrolls V: Skyrim</h3><p>The open-world epic running natively, with Dawnguard, Hearthfire and Dragonborn.</p><span class="tag">DLC</span><span class="tag">New</span></div></div>
         <div class="card game reveal"><div class="cover"><span class="stage alpha">Alpha</span><img src="assets/covers/45410950.jpg" alt="Battlefield 3 cover"></div><div class="body"><h3>Battlefield 3</h3><p>The campaign at a native 60 frames per second, with EA Online sign-in over Recomp Live.</p><span class="tag">60 fps</span><span class="tag">DLC</span></div></div>
         <div class="card game reveal"><div class="cover"><span class="stage beta">Beta</span><img src="assets/covers/584111E0.jpg" alt="Real Steel cover"></div><div class="body"><h3>Real Steel</h3><p>Build your robot and fight Player and Ranked matches online, with leaderboards.</p><span class="tag">Online</span><span class="tag">Leaderboards</span><span class="tag">DLC</span></div></div>
@@ -100,54 +100,50 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <h2>Adding your games</h2>
-        <p>Recomp360 reads your games in the same folder layout the Xbox 360 uses. Copy them from your console as they are, then put them on a USB drive or straight on the Recomp360 hard drive.</p>
+        <p>Install the game's recomp from the Recomp Marketplace, then drop your own game, title update and DLC into Recomp360's folders, just as you have them. Nothing needs extracting or copying in Storage.</p>
       </div>
 
       <div class="split">
-        <div class="tree reveal"><span class="c">USB drive (or the Recomp360 hard drive)</span>
-└─ <span class="d">Xbox360</span>
-   └─ <span class="d">Content</span>
-      └─ <span class="d">0000000000000000</span>          <span class="c">16 zeros: for every profile</span>
-         └─ <span class="d">58410B0F</span>                  <span class="c">the game's title ID</span>
-            ├─ <span class="d">000D0000</span>               <span class="c">the game (Arcade)</span>
-            │  └─ <span class="f">7E38A2BCC89C941C7C…</span>  <span class="c">1.6 GB</span>
-            └─ <span class="d">00000002</span>               <span class="c">downloadable content</span>
-               └─ <span class="f">9E4C2D59CEC81BAA99…</span>  <span class="c">160 MB</span></div>
+        <div class="tree reveal"><span class="c">%LOCALAPPDATA%\Recomp360  (or X:\Recomp360 on any drive)</span>
+├─ <span class="d">Games</span>                     <span class="c">your games, in any form</span>
+│  ├─ <span class="f">Condemned 2.iso</span>          <span class="c">a disc image</span>
+│  └─ <span class="f">7E38A2BCC89C941C7C…</span>      <span class="c">a Games on Demand or Arcade package</span>
+├─ <span class="d">Updates</span>                   <span class="c">title updates, as downloaded</span>
+│  └─ <span class="f">TU_10LC20N_…</span>
+└─ <span class="d">DLC</span>                       <span class="c">downloadable content, as downloaded</span>
+   └─ <span class="f">9E4C2D59CEC81BAA99…</span></div>
         <div class="types reveal">
-          <div class="type"><code>000D0000</code><span><b>Xbox Live Arcade game</b></span></div>
-          <div class="type"><code>00007000</code><span><b>Disc game</b>, installed as Games on Demand</span></div>
-          <div class="type"><code>000B0000</code><span><b>Title update</b> (the game's patch)</span></div>
-          <div class="type"><code>00000002</code><span><b>Downloadable content</b> (DLC)</span></div>
-          <p class="subp" style="margin:8px 4px 0;font-size:14.5px">The example is Motocross Madness. Every game uses the same layout with its own title ID folder. Keep the file names exactly as the console made them: long letters and numbers, no extension.</p>
+          <div class="type"><code>.iso</code><span><b>Disc image</b> of the game disc</span></div>
+          <div class="type"><code>00007000</code><span><b>Games on Demand</b> package, or a disc game installed from the console</span></div>
+          <div class="type"><code>000D0000</code><span><b>Xbox Live Arcade</b> package</span></div>
+          <div class="type"><code>folder</code><span><b>Extracted game</b> (the folder with default.xex)</span></div>
+          <p class="subp" style="margin:8px 4px 0;font-size:14.5px">Recomp360 recognises each file by what's inside it, so names and sub-folders don't matter. The same game plays exactly the same in any of these forms.</p>
         </div>
       </div>
 
-      <p class="subp reveal" style="margin-top:28px">Each game's title ID, folder type and title update are on the <a href="compatibility.html" style="color:#a6ec7a">compatibility list</a>.</p>
+      <p class="subp reveal" style="margin-top:28px">Each game's title ID and required title update are on the <a href="compatibility.html" style="color:#a6ec7a">compatibility list</a>.</p>
 
-      <h3 class="sub reveal">Two ways to add them</h3>
-      <p class="subp reveal">Install the game's recomp from the Recomp Marketplace first. Then:</p>
+      <h3 class="sub reveal">Where to put them</h3>
       <div class="grid g2">
         <div class="card reveal">
-          <h3>From a USB drive</h3>
+          <h3>On this PC</h3>
           <ol>
-            <li>Copy the whole <b>Xbox360</b> folder to the top of the USB drive.</li>
-            <li>Plug the drive in while Recomp360 is running.</li>
-            <li>The game appears in <b>My Games</b>, straight from the USB drive.</li>
-            <li>To keep it on the console, copy it to the Hard Drive in <b>Settings › System › Storage</b>, just like on the Xbox 360.</li>
+            <li>Paste this into File Explorer's address bar:<span class="path">%LOCALAPPDATA%\Recomp360</span></li>
+            <li>Put games in <b>Games</b>, title updates in <b>Updates</b> and DLC in <b>DLC</b>.</li>
+            <li>They show up in <b>My Games</b> within seconds, even while Recomp360 is running.</li>
           </ol>
         </div>
         <div class="card reveal">
-          <h3>Straight to the hard drive</h3>
+          <h3>On another drive</h3>
           <ol>
-            <li>Close Recomp360.</li>
-            <li>Paste this into File Explorer's address bar:<span class="path">%LOCALAPPDATA%\Recomp360\Console</span></li>
-            <li>Copy the <b>0000000000000000</b> folder from <b>Xbox360\Content</b> into it.</li>
-            <li>Start Recomp360. It finds the game when it starts.</li>
+            <li>Make a <b>Recomp360</b> folder at the top of any drive (a second disk, a USB drive) with <b>Games</b>, <b>Updates</b> and <b>DLC</b> inside.</li>
+            <li>Or list any other folders, one per line, in <span class="path">%LOCALAPPDATA%\Recomp360\Config\libraries.txt</span></li>
+            <li>Games, updates and DLC can each be on a different drive.</li>
           </ol>
         </div>
       </div>
 
-      <div class="note reveal"><span>⚠</span><div><b>Downloadable content (00000002) must be copied with Settings › System › Storage.</b> The copy also unpacks it for the game. DLC copied with File Explorer won't work, and DLC only works from the Hard Drive, even when you play the game from a USB drive. Games and title updates work either way.</div></div>
+      <div class="note reveal"><span>✓</span><div><b>Title updates and DLC are read where they are.</b> No more copying in Settings › System › Storage. Games copied from a console in the Xbox 360 layout (<b>Xbox360\Content\0000000000000000\&lt;Title ID&gt;</b>) still work too.</div></div>
     </div>
   </section>
 
